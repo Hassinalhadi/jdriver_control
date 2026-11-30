@@ -1,13 +1,15 @@
 {
-  "app_enabled": false,
-  "allow_auto_accept": false,
-  "allow_deliver_order": false,
-  "allow_floating_menu": false,
-  "allow_android_id": false,
-  "min_key_epoch": 99,
-  "blocked_devices": [],
+  "app_enabled": true,
+  "allow_auto_accept": true,
+  "allow_deliver_order": true,
+  "allow_floating_menu": true,
+  "allow_android_id": true,
+  "min_key_epoch": 1,
+  "blocked_devices": [
+    "JID-3T8W-H8GF"
+  ],
   "blocked_keys": [],
-  "kill_message_ar": "⛔ تم إيقاف هذا الإصدار من التطبيق. يرجى التحديث إلى الإصدار الجديد أو التواصل مع المطور.",
-  "kill_message_en": "⛔ This version of J-Driver has been disabled. Please update to the latest version or contact the developer.",
-  "sig": "812278c6e0669278217dbc1e6a59309a"
+  "kill_message_ar": "",
+  "kill_message_en": "",
+  "sig": "f4329424c46338e8e537cc614eac2363"
 }
