@@ -6,11 +6,11 @@
   "allow_android_id": true,
   "min_key_epoch": 1,
   "blocked_devices": [
-    "JID-9K79-2D63"
+    "JID-UAA8-DMGK"
   ],
   "blocked_keys": [],
   "kill_message_ar": "⚠️ تم إيقاف هذه النسخة من التطبيق عن بُعد من قِبل المطور. للتواصل وشراء مفتاح رسمي: واتساب +966505812141 أو تليجرام @J_Drive1",
   "kill_message_en": "⚠️ This copy of J-Driver has been disabled by the developer. Contact WhatsApp +966505812141 or Telegram @J_Drive1",
-  "sig": "c4a98a2f4c0a37639c54f7152603dc27",
-  "sig_ec": "MEYCIQCRmlcegAfZhpGEtFJ\/3jfoGokpLvgDgfj1Jm\/0Smw6yAIhAPn31mu\/9Z5LuuJucf\/0cWG484xkJ4qtYUhqWxe1eqpg"
+  "sig": "375d8751ce89e4046cb730676811707e",
+  "sig_ec": "MEUCIQCsTcyc2Cus+cA5qV+e8wJkNJILkye14Dx1ibiaVw\/2mgIgUZB9iq6Ny2HzoepiJAIPwbf4eb6tPpbbQm9uA8zdjH8="
 }
